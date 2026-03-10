@@ -5,7 +5,7 @@
 
 <!-- ANIMATED TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=%F0%9F%A7%A0+Building+Production-Grade+AI+Systems;%F0%9F%94%A5+LLMs+%7C+Computer+Vision+%7C+RAG+%7C+Deep+Learning;%F0%9F%9A%80+From+India+Today+Group+to+Goldman+Sachs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=800&height=100&lines=%F0%9F%A7%A0+Building+Production-Grade+AI+Systems;%F0%9F%94%A5+LLMs+%7C+Computer+Vision+%7C+RAG+%7C+Deep+Learning;%F0%9F%9A%80+From+India+Today+Group" alt="Typing SVG" />
 </a>
 
 <!-- ANIMATED SOCIAL BADGES -->
